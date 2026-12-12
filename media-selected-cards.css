@@ -1,0 +1,29 @@
+/* Selected media: numbered sections and source-led cards. */
+body.media-page .media-group{display:grid;grid-template-columns:62px minmax(0,1fr);column-gap:24px;align-items:start;padding:42px 0 44px;counter-increment:media-section}
+body.media-page .connections-hero{counter-reset:media-section}
+body.media-page .media-group::before{content:counter(media-section,decimal-leading-zero);grid-column:1;grid-row:1;color:var(--pf-muted);font-size:20px;line-height:1.35;padding-top:3px}
+body.media-page .media-group h2{grid-column:2;grid-row:1;margin:0 0 24px;font-size:29px;letter-spacing:-.02em}
+body.media-page .media-group .media-grid{grid-column:2;grid-row:2;gap:28px}
+body.media-page .media-card{border-radius:22px;border-color:#c9dedd}
+body.media-page .media-outlet{background:linear-gradient(105deg,#b7dbd9 0%,#9bc6cc 100%);color:#183d44;padding:20px 28px;font-size:27px}
+body.media-page .media-card-body{padding:24px 28px 25px;gap:20px;min-height:164px}
+body.media-page .media-card:hover,body.media-page .media-card:focus-visible{box-shadow:0 12px 26px rgba(35,93,102,.13);border-color:#aac9cc}
+body.media-page .media-card:hover .media-title,body.media-page .media-card:focus-visible .media-title{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+body.media-page .media-card:focus-visible{outline:2px solid var(--pf-teal);outline-offset:4px}
+@media(max-width:760px){body.media-page .media-group{grid-template-columns:38px minmax(0,1fr);column-gap:12px;padding:32px 0 34px}body.media-page .media-group::before{font-size:17px;padding-top:2px}body.media-page .media-group h2{font-size:24px;margin-bottom:18px}body.media-page .media-group .media-grid{gap:16px}body.media-page .media-outlet{font-size:22px;padding:15px 18px}body.media-page .media-card-body{padding:18px;min-height:0;gap:15px}}
+@media(max-width:400px){body.media-page .media-group{grid-template-columns:1fr}body.media-page .media-group::before{grid-column:1;grid-row:1;margin-bottom:5px}body.media-page .media-group h2{grid-column:1;grid-row:2}body.media-page .media-group .media-grid{grid-column:1;grid-row:3}}
+
+/* Quiet category capsules improve scanning without suggesting an action. */
+body.media-page .media-group h2{display:inline-block;justify-self:start;max-width:100%;box-sizing:border-box;padding:9px 20px;border:1px solid #c9dedd;border-radius:999px;background:#edf3f2;color:#235d66;text-wrap:balance}
+@media(max-width:760px){body.media-page .media-group h2{padding:8px 16px}}
+
+/* Heading projects beyond the card column; section numbers are retired. */
+body.media-page .media-group::before{content:none;display:none}
+body.media-page .media-group h2{grid-column:1 / -1;grid-row:1}
+@media(max-width:760px){body.media-page .media-group{grid-template-columns:20px minmax(0,1fr)}body.media-page .media-group h2{grid-column:1 / -1;grid-row:1}body.media-page .media-group .media-grid{grid-column:2;grid-row:2}}
+@media(max-width:400px){body.media-page .media-group{grid-template-columns:16px minmax(0,1fr)}body.media-page .media-group h2{grid-column:1 / -1;grid-row:1}body.media-page .media-group .media-grid{grid-column:2;grid-row:2}}
+
+/* Keep category labels as quiet text; hover changes only their color. */
+body.media-page .media-group h2{padding:0;border:0;border-radius:0;background:none;color:var(--pf-ink);transition:color 180ms ease}
+@media(hover:hover){body.media-page .media-group h2:hover{color:var(--pf-teal)}}
+@media(prefers-reduced-motion:reduce){body.media-page .media-group h2{transition:none}}

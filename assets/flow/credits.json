@@ -1,0 +1,75 @@
+{
+  "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+  "photos": [
+    {
+      "file": "photo-f3345405-500.jpg",
+      "files": [
+        "photo-f3345405-500.jpg"
+      ],
+      "id": "f3345405",
+      "alt": "Factory Automation Robotics Palettizing Bread",
+      "by": "KUKA Roboter GmbH, Bachmann",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg",
+      "source": "Wikimedia Commons"
+    },
+    {
+      "file": "photo-f9436500-500.jpg",
+      "files": [
+        "photo-f9436500-500.jpg"
+      ],
+      "id": "f9436500",
+      "alt": "Modern warehouse with pallet rack storage system",
+      "by": "Axisadman",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Modern_warehouse_with_pallet_rack_storage_system.jpg",
+      "source": "Wikimedia Commons"
+    },
+    {
+      "file": "photo-f131342659-960.jpg",
+      "files": [
+        "photo-f131342659-500.jpg",
+        "photo-f131342659-960.jpg"
+      ],
+      "id": "f131342659",
+      "alt": "Santee Street, Fashion District, Los Angeles (2011-01-08 13.31.51 by David Hilowitz)",
+      "by": "David Hilowitz from San Antonio, USA",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Santee_Street,_Fashion_District,_Los_Angeles_(2011-01-08_13.31.51_by_David_Hilowitz).jpg",
+      "source": "Wikimedia Commons"
+    },
+    {
+      "file": "photo-f131630287.jpg",
+      "files": [
+        "photo-f131630287-500.jpg",
+        "photo-f131630287-960.jpg",
+        "photo-f131630287.jpg"
+      ],
+      "id": "f131630287",
+      "alt": "Printed Circuit Board 9990",
+      "by": "Ashley Pomeroy",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Printed_Circuit_Board_9990.jpg",
+      "source": "Wikimedia Commons"
+    },
+    {
+      "file": "photo-f196431272.jpg",
+      "files": [
+        "photo-f196431272-500.jpg",
+        "photo-f196431272-960.jpg",
+        "photo-f196431272.jpg"
+      ],
+      "id": "f196431272",
+      "alt": "Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk",
+      "by": "Shixart1985",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Working_on_a_planning_session_with_stationery_items,_notebook,_and_colorful_pencils_on_a_wooden_desk.jpg",
+      "source": "Wikimedia Commons"
+    }
+  ]
+}

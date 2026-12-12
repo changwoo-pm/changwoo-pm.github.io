@@ -1,0 +1,116 @@
+/* Work project content hierarchy. Data Projects are excluded. */
+.work-projects .gallery-link{display:flex;flex-direction:column;height:100%}
+.work-projects .gallery-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;gap:12px;padding-top:20px}
+.work-projects .gallery-copy .project-label{font-size:16px;line-height:1.45;color:var(--pf-teal,#27616b);font-weight:500;margin:0;min-height:2.9em}
+.work-projects .gallery-copy h3{font-size:28px;line-height:1.2;max-width:none;margin:0}
+.work-projects .gallery-copy .project-description{font-size:18px;line-height:1.6;color:var(--pf-muted,#53616a);margin:0;max-width:65ch}
+.work-projects .gallery-copy .gallery-action{margin-top:auto;padding-top:12px}
+.work-projects .press-link{font-size:16px;line-height:1.5;display:inline-flex;min-height:44px;align-items:center}
+.work-projects .image-preview .preview-description{display:none}
+.work-projects .image-preview .preview-keyword{font-size:18px;line-height:1.4;font-weight:500}
+.work-case .case-heading .role-line{font-size:16px;line-height:1.5;color:var(--pf-teal,#27616b);letter-spacing:0;text-transform:none}
+.work-case .case-heading h1{margin-bottom:22px}
+.work-case .case-heading .intro{font-size:20px;line-height:1.6;max-width:72ch}
+.work-case .responsibility h2,.work-case .result h2{font-size:24px;line-height:1.35}
+.work-case .responsibility p,.work-case .result p{font-size:18px;line-height:1.65}
+.work-case .case-body{margin-top:0}
+.work-case .result{margin-top:16px}
+@media(max-width:760px){.work-projects .gallery-copy .project-label{min-height:0}.work-projects .gallery-copy h3{font-size:26px}.work-projects .gallery-copy .project-description{font-size:17px}.work-case .case-heading .intro{font-size:18px}.work-case .responsibility h2,.work-case .result h2{font-size:23px}.work-case .responsibility p,.work-case .result p{font-size:17px}}
+/* Compact shared case rhythm, without affecting Data Projects. */
+.work-case .case-heading{padding-top:24px;padding-bottom:0}
+.work-case .case-heading h1{margin-bottom:16px}
+.work-case .case-heading .intro{margin-bottom:24px}
+.work-case .responsibility{margin-top:24px;padding-top:0;gap:24px}
+.work-case .case-visuals{margin:28px 0;gap:24px}
+.work-case .case-body .result{margin:0 0 24px;padding:24px}
+.work-case .capabilities-demonstrated,.work-case .coverage{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;margin:24px 0;padding:0}
+.work-case .capabilities-demonstrated h2,.work-case .coverage h2{font-size:24px;line-height:1.35;margin:0}
+.work-case .capabilities-demonstrated .keywords{display:flex;flex-wrap:wrap;align-content:start;gap:8px;margin:0;padding:0}
+.work-case .coverage-links{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:start}
+.work-case .coverage-links a{font-size:16px;line-height:1.5;min-height:36px;display:inline-flex;align-items:center}
+.work-case .next-project{margin-top:28px}
+.work-projects .gallery-copy{gap:10px;padding-top:16px}
+.work-projects .overview-credit{position:absolute;top:10px;right:10px;z-index:3;padding:4px 7px;border-radius:5px;background:rgba(15,29,32,.75);color:white;font-size:11px;line-height:1.3}
+@media(max-width:760px){.work-case .capabilities-demonstrated,.work-case .coverage{grid-template-columns:1fr;gap:12px;margin:24px 0}.work-case .capabilities-demonstrated h2,.work-case .coverage h2{font-size:23px}.work-case .case-visuals{margin:24px 0;gap:20px}}
+body.work-case .responsibility,body.work-case .case-body .result,body.work-case .capabilities-demonstrated,body.work-case .coverage{grid-template-columns:var(--pf-label-width,250px) minmax(0,1fr);gap:var(--pf-column-gap,40px);padding:20px 0;margin:0 0 20px}
+body.work-case .responsibility h2,body.work-case .case-body .result h2,body.work-case .capabilities-demonstrated h2,body.work-case .coverage h2{font-size:24px;line-height:1.35;margin:0}
+body.work-case .capabilities-demonstrated .keywords{border:0;margin:0;padding:0}
+@media(max-width:760px){body.work-case .responsibility,body.work-case .case-body .result,body.work-case .capabilities-demonstrated,body.work-case .coverage{grid-template-columns:1fr;gap:12px;padding:16px 0;margin-bottom:12px}body.work-case .responsibility h2,body.work-case .case-body .result h2,body.work-case .capabilities-demonstrated h2,body.work-case .coverage h2{font-size:23px}}
+
+/* Project names lead each card; the label and summary stay together below. */
+body.work-projects .gallery-project-title{font-size:28px;line-height:1.2;font-weight:500;letter-spacing:-.02em;color:var(--pf-ink,#20292d);margin:0 0 16px;min-height:2.4em;max-width:none}
+body.work-projects .gallery-copy{gap:0;padding-top:16px}
+body.work-projects .gallery-copy .project-label{min-height:0;margin:0 0 12px;font-size:16px;line-height:1.45}
+body.work-projects .gallery-copy .project-description{margin:0}
+body.work-projects .gallery-copy .gallery-action{padding-top:12px}
+body.work-projects .project-gallery{row-gap:48px}
+@media(max-width:760px){body.work-projects .gallery-project-title{font-size:26px;min-height:0;margin-bottom:14px}body.work-projects .project-gallery{row-gap:36px}body.work-projects .gallery-copy{padding-top:14px}body.work-projects .gallery-copy .project-label{margin-bottom:10px}}
+@media(min-width:1051px){body.work-projects .gallery-project-title{min-height:0}}
+
+/* Category navigation sits directly above the section divider. */
+body.work-projects .gallery-hero{padding-bottom:0}
+body.work-projects .gallery-hero nav{margin-top:32px;margin-bottom:0;padding-bottom:10px}
+body.work-projects .project-group .group-heading{margin-bottom:48px;align-items:start}
+@media(max-width:760px){body.work-projects .project-group .group-heading{margin-bottom:32px}body.work-projects .gallery-hero nav{margin-top:24px;padding-bottom:8px}}
+
+/* Section introductions stay directly under their headings. */
+body.work-projects .project-group .group-heading{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:40px}
+body.work-projects .project-group .group-heading h2{margin:0}
+body.work-projects .project-group .group-heading p{font-size:18px;line-height:1.5;font-style:normal;font-weight:400;color:var(--pf-muted,#53616a);margin:0;max-width:85ch}
+@media(max-width:760px){body.work-projects .project-group .group-heading{gap:10px;margin-bottom:36px}}
+
+/* Capability-led titles, with project context inside the photograph. */
+body.work-projects .gallery-project-title{font-size:28px;line-height:1.25;min-height:2.5em;margin:0 0 16px;font-weight:500}
+body.work-projects .image-preview .preview-keyword{display:block;font-size:18px;line-height:1.4;font-weight:500;white-space:normal;overflow-wrap:break-word}
+body.work-projects .gallery-copy{padding-top:18px}
+@media(max-width:760px){body.work-projects .gallery-project-title{font-size:26px;min-height:0;margin-bottom:14px}body.work-projects .image-preview .preview-keyword{font-size:16px;line-height:1.4}body.work-projects .gallery-copy{padding-top:16px}}
+
+/* Keep each title close to its own image, without an empty second line. */
+body.work-projects .gallery-project-title{min-height:0;margin-bottom:10px}
+
+/* Lower text within the existing gradient, without moving its bounds. */
+body.work-projects .image-preview{padding:64px 24px 26px}
+@media(max-width:760px){body.work-projects .image-preview{padding:54px 18px 26px}}
+
+/* Intro text shares the full case content boundary. */
+body.work-case .case-heading .intro{width:100%;max-width:none;box-sizing:border-box;text-wrap:wrap}
+body.work-case .case-heading{width:100%;max-width:none;box-sizing:border-box}
+
+/* Compact rounded capability tags across work details. */
+body.work-case .capabilities-demonstrated .keywords li{padding:6px 12px;border-radius:10px;line-height:1.4;min-height:0;max-width:100%;box-sizing:border-box;overflow-wrap:break-word}
+
+.project-metric-line{display:block;margin-top:8px;text-wrap:wrap}
+
+/* Outcome paragraphs fill their body column without premature wrapping. */
+body.work-case .case-body .result>div{min-width:0;width:100%;max-width:none}
+body.work-case .case-body .result p{width:100%;max-width:none;white-space:normal;word-break:normal;overflow-wrap:break-word;text-wrap:pretty;box-sizing:border-box}
+
+/* Balanced detail spacing: reduce accumulated margins, retain breathing room. */
+body.work-case.case-unified .responsibility{padding:18px 0;margin:0 0 8px}
+body.work-case.case-unified .case-visuals{margin:24px 0;gap:24px}
+body.work-case .case-body .result,body.work-case .capabilities-demonstrated,body.work-case .coverage{padding:16px 0;margin:0 0 8px}
+body.work-case.case-unified .next-project{margin-top:18px;padding:18px 0}
+body.work-case .case-heading .intro{text-wrap:pretty}
+body.work-case .keep-phrase{white-space:nowrap}
+@media(max-width:760px){body.work-case.case-unified .responsibility{padding:16px 0}body.work-case .case-body .result,body.work-case .capabilities-demonstrated,body.work-case .coverage{padding:14px 0;margin-bottom:6px}body.work-case.case-unified .case-visuals{margin:20px 0;gap:20px}}
+
+/* Keep metrics together when they fit; wrap the whole group only when needed. */
+.project-metric-line{display:inline-block;max-width:100%;margin:0;vertical-align:baseline;white-space:normal;text-wrap:wrap}
+
+/* Robotics evidence follows the shared detail-page columns and compact rhythm. */
+body.work-case .case-body .robotics-workstream{padding:20px 0;margin:0 0 8px;gap:var(--pf-column-gap,40px)}
+body.work-case .robotics-workstream h2{font-size:24px;line-height:1.35}
+body.work-case .robotics-workstream p{max-width:none;text-wrap:pretty}
+@media(max-width:760px){body.work-case .case-body .robotics-workstream{padding:16px 0;gap:12px}body.work-case .robotics-workstream h2{font-size:23px}}
+
+/* Match category names to their sections and keep navigation near the divider. */
+body.work-projects .gallery-hero{margin-bottom:0;padding-bottom:0}
+body.work-projects .gallery-hero nav{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:48px;margin-bottom:0;padding-bottom:10px}
+body.work-projects .gallery-hero + .project-group{margin-top:0}
+@media(max-width:760px){body.work-projects .gallery-hero nav{margin-top:32px;gap:10px 20px;padding-bottom:10px}}
+
+/* Compact attribution and right-aligned project return actions. */
+body.work-case.case-unified .case-visuals .photo-credit-small{font-size:11px;line-height:1.45;margin-top:8px}
+body.work-case.case-unified a.back-link,body.work-case.case-unified a.next-project{display:flex;width:fit-content;max-width:100%;min-height:44px;align-items:center;justify-content:center;flex-direction:row;gap:8px;margin-left:auto;margin-right:0;padding:10px 18px;border:1px solid #cbdadb;border-radius:12px;background:#f1f6f5;color:var(--pf-teal,#27616b);font-size:15px;line-height:1.4;text-decoration:none;box-sizing:border-box}
+body.work-case.case-unified a.back-link:hover,body.work-case.case-unified a.next-project:hover{background:#e5eeed;border-color:#9ebabc}
+body.work-case.case-unified a.back-link:focus-visible,body.work-case.case-unified a.next-project:focus-visible{outline:2px solid var(--pf-teal,#235d66);outline-offset:4px}

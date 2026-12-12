@@ -1,69 +1,9 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!DOCTYPE html>
 
-<title>Contact — Changwoo Kim</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2732%27 fill=%27%23173b43%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Helvetica,Arial,sans-serif%27 font-size=%2728%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23fafaf7%27%3ECK%3C/text%3E%3C/svg%3E">
-<meta name="description" content="Contact Changwoo Kim: email, LinkedIn, résumé and Google Scholar.">
-<link rel="stylesheet" href="site.css">
-</head>
-<body>
-<main>
-
-
-<nav aria-label="Site">
-  <b><a href="index.html">Changwoo Kim.</a></b>
-  <div>
-    <a href="index.html#work">Selected work</a>
-    <a href="index.html#press">Press</a>
-    <a href="background.html">Background</a>
-    <a href="resume.html">Résumé</a>
-    <a href="contact.html" class="nav-cta" aria-current="page">Contact</a>
-  </div>
-</nav>
-
-<section class="contact-page" aria-labelledby="contact-title">
-  <h1 id="contact-title">Get in touch</h1>
-  <blockquote class="contact-quote">
-    <p>“A clean day one is better than a messy, late one.”</p>
-    <footer>A rule I work by</footer>
-  </blockquote>
-  <dl>
-    <div>
-      <dt>Email</dt>
-      <dd><a href="mailto:changwookim1217@gmail.com">changwookim1217@gmail.com</a><button type="button" id="copy-email" data-email="changwookim1217@gmail.com">Copy</button></dd>
-    </div>
-    <div>
-      <dt>LinkedIn</dt>
-      <dd><a href="https://www.linkedin.com/in/changwookim" target="_blank" rel="noopener">linkedin.com/in/changwookim</a></dd>
-    </div>
-    <div>
-      <dt>Résumé</dt>
-      <dd><a href="resume.html">View or download</a></dd>
-    </div>
-    <div>
-      <dt>Google Scholar</dt>
-      <dd><a href="https://scholar.google.com/citations?user=s7bef6QAAAAJ" target="_blank" rel="noopener">Patents and publications</a></dd>
-    </div>
-    <div>
-      <dt>Location</dt>
-      <dd>Irvine, CA · U.S. Permanent Resident</dd>
-    </div>
-  </dl>
-</section>
-<script>
-  // Copies the email address, for visitors whose browser has no mail app set up.
-  document.getElementById('copy-email').addEventListener('click', function () {
-    var b = this;
-    navigator.clipboard.writeText(b.dataset.email).then(function () {
-      b.textContent = 'Copied';
-      setTimeout(function () { b.textContent = 'Copy'; }, 2000);
-    });
-  });
-</script>
-
-</main>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Contact — Changwoo Kim</title><link href="style.css?v=124a1ed127" rel="stylesheet"/><link href="content-design.css?v=36cc145a4b" rel="stylesheet"/><link href="taste-flow.css?v=88e88178f4" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="layout-refinement.css?v=95bda057ad" rel="stylesheet"/><link href="portfolio-system.css?v=26eb484a10" rel="stylesheet"/><link href="connections.css?v=cf9dbb678f" rel="stylesheet"/></head><body class="portfolio-system connections-page contact-page"><a class="skip-link" href="#main-content">Skip to content</a><div class="wrap"><header><a class="brand" href="index.html">Changwoo Kim.</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="data.html?v=labels-20261211">Data Projects</a><a href="background.html">Background</a><a class="nav-media" href="media.html">Media Coverage</a><a aria-current="page" class="nav-contact" href="contact.html">Contact</a></nav></header><main class="connections-main" id="main-content"><section class="contact-intro"><h1>Get in touch</h1><blockquote><p>“A clean day one is better than a messy, late one.”</p><cite>A rule I work by</cite></blockquote></section>
+<section aria-label="Contact details" class="contact-details"><dl>
+<div class="contact-row"><dt>Email</dt><dd><div class="email-actions"><a class="contact-link" href="mailto:changwookim1217@gmail.com" id="contact-email">changwookim1217@gmail.com</a><button aria-label="Copy email address" class="copy-email" data-copy-email="changwookim1217@gmail.com" hidden="" type="button">Copy</button></div><span aria-live="polite" class="copy-status" role="status"></span></dd></div>
+<div class="contact-row"><dt>LinkedIn</dt><dd><a class="contact-link" href="https://www.linkedin.com/in/changwookim" rel="noopener noreferrer" target="_blank"><span>linkedin.com/in/changwookim</span><span aria-hidden="true" class="link-arrow">↗</span></a></dd></div>
+<div class="contact-row"><dt>Google Scholar</dt><dd><a class="contact-link" href="https://scholar.google.com/citations?user=s7bef6QAAAAJ" rel="noopener noreferrer" target="_blank"><span>Patents and publications</span><span aria-hidden="true" class="link-arrow">↗</span></a></dd></div>
+<div class="contact-row"><dt>Location</dt><dd>Irvine, CA <span class="contact-location-detail">U.S. Permanent Resident</span></dd></div>
+</dl></section></main><footer><div><strong><a href="contact.html">Continue the conversation</a></strong><p>Technology programs and new business operations.</p></div><nav aria-label="Contact"><a href="mailto:changwookim1217@gmail.com">Email: changwookim1217@gmail.com</a><a href="https://www.linkedin.com/in/changwookim" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></nav></footer></div><script defer="" src="connections.js?v=543ab0c006"></script></body></html>

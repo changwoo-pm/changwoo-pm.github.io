@@ -1,0 +1,13 @@
+/* Shared consulting card and detail hierarchy; other project groups unchanged. */
+#scouting .gallery-copy{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding-top:20px}
+#scouting .gallery-copy .consulting-label{margin:0;color:var(--pf-teal,#235d66);font-size:16px;font-weight:500;line-height:1.4}
+#scouting .gallery-copy h3{margin:0;font-size:28px;line-height:1.2}
+#scouting .gallery-copy .consulting-description{margin:0;color:#53616a;font-size:18px;line-height:1.6;max-width:65ch}
+#scouting .gallery-action{margin-top:8px}
+.consulting-case .consulting-scope{margin:12px 0 22px;padding:18px 0;border-top:1px solid #dce4e4;border-bottom:1px solid #dce4e4}
+.consulting-case .consulting-scope p{margin:0 0 8px;font-size:18px;line-height:1.5}
+.consulting-case .consulting-scope .budget-note{font-size:16px;color:#53616a;margin-bottom:0}
+@media(max-width:600px){#scouting .gallery-copy h3{font-size:26px}#scouting .gallery-copy .consulting-description{font-size:17px}}
+#scouting .gallery-link{display:flex;flex-direction:column;height:100%}
+#scouting .gallery-copy{flex:1}
+#scouting .gallery-copy .gallery-action{margin-top:auto;padding-top:8px}

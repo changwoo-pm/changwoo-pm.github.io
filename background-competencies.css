@@ -1,0 +1,54 @@
+
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+#overview{padding:24px 0 34px}
+#overview h1,#overview h3,#resume h2{margin:0}
+.topline a{color:#235d66;font-size:18px;padding:8px 16px;border:1px solid #aac4c5;border-radius:24px}
+#overview .pitch{font-size:clamp(24px,2.3vw,32px);line-height:1.23;color:#20272b;font-weight:600;margin:18px 0 8px;max-width:none;text-wrap:balance}
+#overview em{font-style:normal;color:#235d66}
+#overview .bio{font-size:19px;line-height:1.5;max-width:none;margin:0;text-wrap:pretty}
+#overview h2{font-size:25px;margin:32px 0 16px}
+.proofs,.path{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+#overview a{text-decoration:none}
+#overview .proof{display:flex;flex-direction:column;border-left:3px solid #77a9aa;padding:5px 14px 8px 20px;}
+#overview h3{font-size:22px;line-height:1.25}
+.proof b{font-size:clamp(25px,2.35vw,34px);color:#235d66;margin:14px 0 2px;letter-spacing:-.035em}
+#overview small{font-size:16px;color:#53616a}
+.proof span{font-size:18px;line-height:1.48;margin:14px 0 18px;color:#394950;text-wrap:pretty}
+.proof u{margin-top:auto;color:#235d66;text-underline-offset:4px;font-size:17px}
+.path{grid-template-columns:repeat(5,1fr);gap:0}
+.path > div{display:grid;grid-template-rows:auto 1fr auto;gap:4px;padding:12px 8px 10px 0;font-size:17px;position:relative;border-top:2px solid #b7d2d3}
+.path > div:before{position:absolute;content:'';width:10px;height:10px;top:-6px;border-radius:50%;background:#235d66}
+.path strong{font-size:21px;color:#235d66}
+
+#resume{border-top:0;padding-top:16px}
+#experience :target{background:#edf3f2;outline:5px solid #edf3f2}
+main [id]{scroll-margin-top:90px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(max-width:940px){.proofs,.path{grid-template-columns:1fr}.path > div{border:0;border-left:2px solid #b7d2d3;padding:5px 0 12px 18px;grid-template-columns:1fr auto}.path strong{grid-column:1/-1}.path > div:before{left:-6px;top:15px}#overview .bio{font-size:18px}.topline a{font-size:16px;padding:6px 10px}.proof b{margin-top:8px}.proof span{margin:8px 0}.proofs{gap:18px}}
+
+.portfolio-metrics{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px}.portfolio-metrics b{font-size:16px;line-height:1.4;letter-spacing:0;color:#235d66;background:#edf3f2;border:1px solid #c9dedd;border-radius:999px;padding:6px 10px;margin:0}.proof span strong{color:#20272b}.proof .portfolio-metrics+span{margin:10px 0 18px}@media(max-width:760px){.portfolio-metrics b{font-size:16px}}
+
+#overview .proofs + h2{font-size:22px;line-height:1.25;margin-top:58px;margin-bottom:20px}
+@media(max-width:940px){#overview .proofs + h2{margin-top:46px}}
+
+/* Consistent competency order and a compact lifecycle presentation. */
+.portfolio-metrics{flex-direction:column;align-items:flex-start;gap:7px;margin:16px 0 3px}.portfolio-metrics b{white-space:nowrap}.proof span{margin:14px 0 0}.proof .portfolio-metrics+span{margin:14px 0 0}.proof .portfolio-metrics+span+span{margin-top:12px}
+.path{gap:12px}.path > div{border:1px solid #dce9e8;border-radius:12px;background:#f6f9f8;padding:16px 14px;gap:8px}.path > div:before{display:none}.path .company-logo{width:46px;height:25px;object-fit:contain;object-position:left center;align-self:end}.path strong{color:#235d66}.topline#resume{margin-top:66px;padding-top:16px}#resume h2{font-size:25px;line-height:1.25}
+@media(max-width:940px){.path{gap:10px}.path > div{border:1px solid #dce9e8;padding:12px 14px;grid-template-columns:1fr auto}.path strong{grid-column:1/-1}.path .company-logo{width:46px}.topline#resume{margin-top:46px;padding-top:16px}}
+
+/* Place company marks consistently at the lower right. */
+.path > div{position:relative;padding-bottom:48px}.path .company-logo{position:absolute;right:14px;bottom:12px;object-position:right center}
+@media(max-width:940px){.path > div{padding-bottom:48px}.path .company-logo{right:14px;bottom:10px}}
+
+/* Annual delivery metrics share the first line; annual budget follows. */
+.portfolio-metrics-program .annual-delivery-metrics{display:flex;flex-wrap:wrap;gap:7px;max-width:100%}
+.portfolio-metrics-program b{font-size:16px;padding:6px 8px}
+
+@media(max-width:1100px){#overview .proof{padding-left:12px;padding-right:0}}
+
+/* Circular stage icons use the same quiet teal treatment as the existing cards. */
+.path>div{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.path .lifecycle-icon{display:grid;place-items:center;width:54px;height:54px;border:1px solid #b7d2d3;border-radius:50%;background:#e6f0f0;color:#235d66;margin-bottom:4px;flex-shrink:0}
+.path .lifecycle-icon svg{display:block;width:28px;height:28px}
+.path .lifecycle-description{font-size:17px;line-height:1.55}
+@media(max-width:940px){.path .lifecycle-icon{width:48px;height:48px}.path .lifecycle-icon svg{width:26px;height:26px}}

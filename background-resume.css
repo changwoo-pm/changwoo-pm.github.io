@@ -1,0 +1,95 @@
+/* Résumé layout; certificates intentionally retain their existing styles. */
+.portfolio-system.background-page .resume-hero{padding:32px 0 24px}
+.portfolio-system.background-page .resume-hero .role-line{margin:0 0 12px;font-size:15px;color:#245d63}
+.portfolio-system.background-page .resume-hero h1{margin:0 0 20px}
+.portfolio-system.background-page .resume-position{font-size:25px;line-height:1.35;font-weight:500;margin:0 0 12px;max-width:none}
+.portfolio-system.background-page .resume-hero .intro{max-width:100%;font-size:18px;line-height:1.65;margin:0}
+.portfolio-system.background-page .anchor-nav{padding:0 0 12px;gap:8px 28px}
+.portfolio-system.background-page main>.resume-section,
+.portfolio-system.background-page main>#education{padding:32px 0}
+.portfolio-system.background-page .resume-section>h2,
+.portfolio-system.background-page #education>h2{margin:0 0 22px;font-size:30px}
+.portfolio-system.background-page .resume-entry{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,2.4fr);gap:36px;padding:26px 0;border-top:1px solid #d8dfdf;margin:0}
+.portfolio-system.background-page .resume-entry:last-child{padding-bottom:0}
+.portfolio-system.background-page .resume-employer h3{font-size:23px;line-height:1.3;margin:0 0 8px}
+.portfolio-system.background-page .resume-employer p{font-size:15px;line-height:1.5;margin:0;color:#53616a}
+.portfolio-system.background-page .resume-employer .resume-dates{margin-top:9px;color:#245d63;font-weight:500}
+.portfolio-system.background-page .resume-detail h4{font-size:20px;line-height:1.4;font-weight:600;margin:0 0 12px}
+.portfolio-system.background-page .resume-detail ul{margin:0;padding-left:20px;display:grid;gap:12px}
+.portfolio-system.background-page .resume-detail li{font-size:17px;line-height:1.65;padding-left:3px;text-wrap:pretty}
+.portfolio-system.background-page .resume-detail strong{font-weight:600;color:#203033}
+.portfolio-system.background-page #education .background-row{padding:20px 0;grid-template-columns:minmax(240px,1fr) minmax(0,2.4fr);gap:36px}
+.portfolio-system.background-page #education h3{font-size:21px}
+.portfolio-system.background-page #education p{font-size:18px}
+.portfolio-system.background-page .education-period{display:block;margin-top:4px;font-size:15px;color:#53616a}
+.portfolio-system.background-page .resume-skill-row{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,2.4fr);gap:36px;padding:16px 0;border-top:1px solid #d8dfdf}
+.portfolio-system.background-page .resume-skill-row h3{font-size:19px;line-height:1.5;margin:0}
+.portfolio-system.background-page .resume-skill-row p{font-size:17px;line-height:1.65;margin:0;max-width:none;text-wrap:pretty}
+@media(max-width:760px){
+.portfolio-system.background-page .resume-hero{padding-top:24px}
+.portfolio-system.background-page .resume-position{font-size:22px}
+.portfolio-system.background-page .resume-entry,.portfolio-system.background-page #education .background-row,.portfolio-system.background-page .resume-skill-row{grid-template-columns:1fr;gap:14px}
+.portfolio-system.background-page .resume-employer .resume-dates{margin-top:4px}
+.portfolio-system.background-page .resume-detail h4{font-size:19px}
+.portfolio-system.background-page .resume-detail li{font-size:17px}
+.portfolio-system.background-page .resume-section>h2,.portfolio-system.background-page #education>h2{font-size:28px}
+}
+
+/* User refinement: shared item scale and section-only dividers. */
+.portfolio-system.background-page .resume-employer h3,
+.portfolio-system.background-page #education h3,
+.portfolio-system.background-page .resume-skill-row h3{font-size:23px;line-height:1.3;font-weight:600}
+.portfolio-system.background-page .resume-entry,
+.portfolio-system.background-page #education .background-row,
+.portfolio-system.background-page .resume-skill-row{border:0}
+.portfolio-system.background-page #education .rows{border:0}
+.portfolio-system.background-page #education .background-row p{font-size:17px;line-height:1.65}
+.portfolio-system.background-page .education-label .education-period{margin-top:8px;font-size:15px;color:#245d63}
+.portfolio-system.background-page .data-tools-context{font-size:15px;line-height:1.6;color:#53616a;max-width:none;margin:-8px 0 18px}
+.portfolio-system.background-page #skills .resume-skill-row h3{font-size:23px;line-height:1.3;font-weight:600}
+
+.portfolio-system.background-page #papers p{max-width:none;width:100%;text-wrap:wrap}
+
+/* Fellowship uses the same scale and columns as other experience entries. */
+.portfolio-system.background-page .resume-role-context,
+.portfolio-system.background-page .fellowship-selection{font-size:17px;line-height:1.65;max-width:none;margin:0 0 12px}
+.portfolio-system.background-page .fellowship-inline-metrics{display:flex;flex-wrap:wrap;gap:6px 24px;margin:0 0 14px;font-size:17px;line-height:1.65;color:#53616a}
+.portfolio-system.background-page .fellowship-source{font-size:17px;line-height:1.65;color:#245d63;text-decoration:underline;text-underline-offset:4px}
+.portfolio-system.background-page .fellowship-note{font-size:13px;line-height:1.5;color:#53616a;max-width:none;margin:8px 0 0}
+
+/* Compact, labelled selection facts at the regular body scale. */
+.portfolio-system.background-page .fellowship-selection-block{margin-top:20px}
+.portfolio-system.background-page .fellowship-selection strong{font-weight:600}
+.portfolio-system.background-page .fellowship-selection-grid{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:12px 24px;margin:16px 0 18px;padding:0}
+.portfolio-system.background-page .fellowship-selection-grid dt{font-size:15px;line-height:1.5;color:#53616a;margin:0 0 4px}
+.portfolio-system.background-page .fellowship-selection-grid dd{font-size:17px;line-height:1.5;font-weight:600;color:#203033;margin:0}
+.portfolio-system.background-page .fellowship-reference .fellowship-note{margin-top:5px;font-size:13px;line-height:1.5}
+@media(max-width:560px){.portfolio-system.background-page .fellowship-selection-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}.portfolio-system.background-page .fellowship-selection-grid>div:last-child{grid-column:1/-1}}
+
+/* User-provided founding Fellow card, kept secondary to the experience text. */
+body.background-page #ai-fellowship .turing-fellow-image{display:block;width:220px;max-width:100%;height:auto;margin-top:18px;border-radius:14px}
+
+/* Final Background reading scale, overriding older resume-specific sizes. */
+body.portfolio-system.background-page main .resume-detail p:not(.fellowship-note),body.portfolio-system.background-page main .resume-detail li,body.portfolio-system.background-page main .resume-skill-row p,body.portfolio-system.background-page main .fellowship-selection-grid dd{font-size:19px;line-height:1.65}
+body.portfolio-system.background-page main .resume-employer p,body.portfolio-system.background-page main .education-period,body.portfolio-system.background-page main .data-tools-context,body.portfolio-system.background-page main .fellowship-selection-grid dt{font-size:17px;line-height:1.5}
+body.portfolio-system.background-page main .fellowship-source{font-size:18px}
+body.portfolio-system.background-page main .fellowship-reference .fellowship-note{font-size:15px;line-height:1.6}
+body.portfolio-system.background-page #certifications p{font-size:16px}
+@media(max-width:760px){body.portfolio-system.background-page main .resume-detail p:not(.fellowship-note),body.portfolio-system.background-page main .resume-detail li,body.portfolio-system.background-page main .resume-skill-row p,body.portfolio-system.background-page main .fellowship-selection-grid dd{font-size:18px}}
+
+/* Background positioning: summary plus three evidence-based strengths. */
+body.portfolio-system.background-page .resume-hero .background-strengths{margin:18px 0 0;padding-left:1.25em;max-width:none}
+body.portfolio-system.background-page .resume-hero .background-strengths li{font-size:var(--pf-text,19px);line-height:1.6;margin:0 0 18px;padding-left:4px;color:var(--pf-muted,#53616a);text-wrap:pretty}
+body.portfolio-system.background-page .resume-hero .background-strengths li:last-child{margin-bottom:0}
+body.portfolio-system.background-page .resume-hero .background-strengths strong{display:block;font-size:21px;line-height:1.4;font-weight:600;color:var(--pf-ink,#20272b)}
+
+body.portfolio-system.background-page .resume-hero .strength-description{display:block;margin:6px 0 0 10px}
+@media(max-width:760px){body.portfolio-system.background-page .resume-hero .background-strengths strong{font-size:20px}body.portfolio-system.background-page .resume-hero .strength-description{margin-left:6px}}
+
+/* Indent item labels beneath their section headings. */
+body.portfolio-system.background-page #education .background-row>.education-label,body.portfolio-system.background-page #education .background-row>h3,body.portfolio-system.background-page #skills .resume-skill-row>h3,body.portfolio-system.background-page #data-tools .resume-skill-row>h3{padding-left:16px}
+@media(max-width:760px){body.portfolio-system.background-page #education .background-row>p,body.portfolio-system.background-page #skills .resume-skill-row>p,body.portfolio-system.background-page #data-tools .resume-skill-row>p{padding-left:16px}}
+
+/* Resume sections share one heading level. */
+body.portfolio-system.background-page main #experience>h2,body.portfolio-system.background-page main #education>h2,body.portfolio-system.background-page main #skills>h2,body.portfolio-system.background-page main #data-tools>h2,body.portfolio-system.background-page main #certifications h2,body.portfolio-system.background-page main #papers>h2{font-size:30px;line-height:1.25}
+@media(max-width:760px){body.portfolio-system.background-page main #experience>h2,body.portfolio-system.background-page main #education>h2,body.portfolio-system.background-page main #skills>h2,body.portfolio-system.background-page main #data-tools>h2,body.portfolio-system.background-page main #certifications h2,body.portfolio-system.background-page main #papers>h2{font-size:28px}}
